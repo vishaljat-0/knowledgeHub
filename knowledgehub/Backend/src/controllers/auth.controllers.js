@@ -26,7 +26,7 @@ export const registerController = async (req, res) => {
       password,
     });
 
-    res.status(200).json({
+    res.status(201).json({
       message: "User registered successfully",
       user: {
         id: user._id,

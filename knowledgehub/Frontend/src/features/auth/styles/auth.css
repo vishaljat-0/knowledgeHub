@@ -1,0 +1,138 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+.kh-auth-root {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    sans-serif;
+  background-color: #090a0c;
+  color: #f5f5f5;
+  min-height: 100vh;
+  min-height: 100dvh;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.kh-ambient-glow {
+  background: radial-gradient(
+    circle at 50% 0%,
+    rgba(167, 139, 250, 0.09) 0%,
+    rgba(167, 139, 250, 0.03) 35%,
+    transparent 70%
+  );
+}
+
+.kh-auth-card {
+  background-color: #141619;
+  border: 1px solid #292d32;
+  border-radius: 12px;
+  box-shadow:
+    0 24px 64px rgba(0, 0, 0, 0.65),
+    inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+.kh-auth-input {
+  background-color: #1b1e22;
+  border: 1px solid #292d32;
+  border-radius: 8px;
+  color: #f5f5f5;
+  min-height: 44px;
+  font-size: 16px;
+  transition:
+    border-color 150ms ease,
+    box-shadow 150ms ease,
+    background-color 150ms ease;
+}
+
+@media (min-width: 640px) {
+  .kh-auth-input {
+    font-size: 14px;
+    min-height: 40px;
+  }
+}
+
+.kh-auth-input::placeholder {
+  color: #6b7280;
+}
+
+.kh-auth-input:hover:not(:focus) {
+  border-color: #3a3f47;
+}
+
+.kh-auth-input:focus {
+  outline: none;
+  border-color: #a78bfa;
+  box-shadow: 0 0 0 3px rgba(167, 139, 250, 0.2);
+}
+
+.kh-auth-input[aria-invalid="true"] {
+  border-color: #ef4444;
+}
+
+.kh-auth-input[aria-invalid="true"]:focus {
+  border-color: #ef4444;
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.2);
+}
+
+.kh-btn-primary {
+  background-color: #e6e6e6;
+  color: #111111;
+  border-radius: 8px;
+  min-height: 44px;
+  font-weight: 500;
+  transition:
+    background-color 150ms ease,
+    transform 100ms ease,
+    opacity 150ms ease;
+}
+
+.kh-btn-primary:hover:not(:disabled) {
+  background-color: #ffffff;
+}
+
+.kh-btn-primary:active:not(:disabled) {
+  transform: scale(0.99);
+}
+
+.kh-btn-primary:focus-visible {
+  outline: 2px solid #a78bfa;
+  outline-offset: 2px;
+}
+
+.kh-btn-primary:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.kh-btn-secondary {
+  background-color: #1b1e22;
+  color: #f5f5f5;
+  border: 1px solid #292d32;
+  border-radius: 8px;
+  min-height: 44px;
+  font-weight: 500;
+  transition:
+    background-color 150ms ease,
+    border-color 150ms ease,
+    transform 100ms ease;
+}
+
+.kh-btn-secondary:hover:not(:disabled) {
+  background-color: #22262c;
+  border-color: rgba(167, 139, 250, 0.4);
+}
+
+.kh-btn-secondary:active:not(:disabled) {
+  transform: scale(0.99);
+}
+
+.kh-btn-secondary:focus-visible {
+  outline: 2px solid #a78bfa;
+  outline-offset: 2px;
+}
+
+@media (min-width: 640px) {
+  .kh-btn-primary,
+  .kh-btn-secondary {
+    min-height: 40px;
+  }
+}
